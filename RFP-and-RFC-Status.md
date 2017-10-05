@@ -142,7 +142,7 @@ first-class OSGi citizens, making it easy to write RESTful services in a
 familiar way, whilst simultaneously having access to the benefits of the
 modular, service-based OSGi runtime.
 
-***RFC 216: Push Streams (ACTIVE)***
+***RFC 216: Push Streams***
 
 The OSGi specifications have described how to distribute OSGi services
 across VM boundaries now for a number of years. However many OSGi
@@ -155,7 +155,7 @@ Services specification defines mechanisms for asynchronously invoking
 services, it does not address some concerns specific to eventing. This
 RFP aims to address the issue of Distributed Events in an OSGi context.
 
-***RFC 215 - Object Conversion (Not Active)***
+***RFC 215 - Object Conversion***
 
 Java is a type safe language that can be used to create applications
 that are easy to navigate in an IDE and that significantly reduce time
@@ -166,12 +166,12 @@ investigates the issues that surrounding the use of type safe interfaces
 and DTOs where traditionally properties and other string based solutions
 are used.
 
-***RFC 213 - Serial Device Service (Not Active)***
+***RFC 213 - Serial Device Service***
 
 This document defines the Java API to communicate with Serial devices on
 the OSGi platform.
 
-***RFC 212 - Field Injection for Declarative Services (Not Active)***
+***RFC 212 - Field Injection for Declarative Services***
 
 The component model defined by Declarative Services is using a method
 based approach for injecting referenced services into the component.
@@ -180,11 +180,11 @@ the same boiler plate code for each and every reference. This RFC aims
 to provide a technical design to add field injection to Declarative
 Services. This RFC focuses on field injection for Declarative Services.
 
-***RFC 211 – Event Admin Update (Not Active)***
+***RFC 211 – Event Admin Update***
 
 That RFC document covers some new Event Admin enhancements.
 
-***RFC 210 - Device Abstraction Layer Functions (Not Active)***
+***RFC 210 - Device Abstraction Layer Functions***
 
 Defines a core set of functions to RFC-0196 Device Abstraction Layer.
 They provide an interoperability between the different specific domains.
@@ -249,7 +249,7 @@ addresses this issue.
 This document defines the device category for USB devices information in
 OSGi.
 
-***RFC 201 Subsystems Update (Not Active)***
+***RFC 201 Subsystems Update***
 
 This RFC proposes various updates to the Subsystem Service
 Specification.
