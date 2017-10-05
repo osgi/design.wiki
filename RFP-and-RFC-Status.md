@@ -48,7 +48,7 @@ the CDI technology to reuse their skills in an OSGi context.
 
 **DESIGN COMPLETE**
 
-***RFC-232: JPA Service Enhancements (ACTIVE)***
+***RFC-232: JPA Service Enhancements***
 
 The OSGi JPA Service provides a modular mechanism for using JPA within
 an OSGi framework. Version 1.0 of the JPA Service was introduced in the
@@ -58,7 +58,7 @@ specifications such as the Transaction Control Service. This RFP gathers
 updated requirements to ensure the continued usefulness of the JPA
 service.
 
-***RFC 231: Remote Service Intents (ACTIVE)***
+***RFC 231: Remote Service Intents***
 
 OSGi Remote Services are a powerful, flexible way to expose OSGi
 services from one framework into another. The model allows great
@@ -70,27 +70,27 @@ safely used in the Remote Service API. This RFC aims to provide some
 basic remote service intents that can be relied upon to provide support
 for simple synchronous and asynchronous remote services.
 
-***RFC 230 Promise Update (ACTIVE)***
+***RFC 230 Promise Update***
 
 Updates to the Promise specification.
 
-***RFC-227 Configuration Admin Updates (ACTIVE)***
+***RFC-227 Configuration Admin Updates***
 
 Updates to Configuration Admin for R7.
 
-***RFC 224: Resolver Service Updates (ACTIVE)***
+***RFC 224: Resolver Service Updates***
 
 Updates to the Resolver Service for Release 7.
 
-***RFC 223: Http Whiteboard Updates (ACTIVE)***
+***RFC 223: Http Whiteboard Updates***
 
 Updates to Http Whiteboard for Release 7
 
-***RFC 222: Declarative Services Updates (ACTIVE)***
+***RFC 222: Declarative Services Updates***
 
 Updates to Declarative Services for Release 7.
 
-***RFC 221 Transaction Control (ACTIVE)***
+***RFC 221 Transaction Control***
 
 The OSGi Alliance Enterprise Expert Group has developed adaptations of
 the JDBC, JTA, and JPA Java EE specifications. These resulted in a
@@ -102,7 +102,7 @@ and used together. This RFC proposes a client transaction management
 specification that fully leverages the OSGi service model and Java 8,
 whilst also making it easy to use resources as part of the transaction.
 
-***RFC 220 Bundle Annotations (ACTIVE)***
+***RFC 220 Bundle Annotations***
 
 In the light of the enRoute project bnd pioneered the use of build time
 annotations to generate manifest headers. The use of annotations makes
@@ -110,7 +110,7 @@ it easier to manage manifest headers per component, significantly
 minimizes errors, and leverages the Java type system to provide content
 assist in IDEs.
 
-***RFC 219 LogService Update (ACTIVE)***
+***RFC 219 LogService Update***
 
 Logging is a crucial component to discover software bugs in a software
 system. The OSGi Log Service was the first compendium service and the
@@ -273,7 +273,7 @@ runtime. When a bundle consumes too many resources, the Resource
 Monitoring solution notifies interested applications and limits resource
 allocations.
 
-***RFC 199 EnOcean Device Service (Not Active)***
+***RFC 199 EnOcean Device Service***
 
 This specification defines the Java API to discover and control EnOcean
 devices on the OSGi platform and according to OSGi service design
@@ -283,7 +283,7 @@ service design patterns are used on the one hand for dynamic discovery,
 control and eventing of local and networked devices and on the other
 hand for dynamic network advertising and control of local OSGi services.
 
-***RFC 198 System Bundle Framework Hooks (not Active)***
+***RFC 198 System Bundle Framework Hooks***
 
 The OSGi Core specification version 4.2 introduced service hooks and
 version 4.3 introduced bundle, resolver and weaving hooks. The service,
@@ -297,23 +297,23 @@ hide services, bundles and capabilities from the system bundle. This RFC
 specifies the behavior of framework hooks when acting upon the system
 bundle.
 
-***RFC 197 OSGi Package Type Annotations (Not Active)***
+***RFC 197 OSGi Package Type Annotations***
 
 OSGi may soon move to full Java 5 language support include annotations.
 Some standard OSGi annotations, such as package version, type role,
 etc., need to be defined. This RFC proposes an initial set of standard
 OSGi package and type annotations.
 
-***RFC 196 Device Abstraction Layer (Not Active)***
+***RFC 196 Device Abstraction Layer***
 
 Defines a new device abstraction API in OSGi platform. It provides a
 simple access to the devices and their functionality.
 
-***RFC 195 Service Scopes (Not Active)***
+***RFC 195 Service Scopes***
 
 Add prototype service scope to OSGi Service Layer
 
-***RFC 192 ZigBee Device Service (Not Active)***
+***RFC 192 ZigBee Device Service***
 
 This specification defines the Java API to discover, control and
 implement ZigBee devices on the OSGi platform and according to OSGi
@@ -324,12 +324,12 @@ control and eventing of local and networked devices and on the other
 hand for dynamic network advertising and control of local OSGi services
 implementing this API.
 
-***RFC 191 Weaving Hook Enhancements (Not Active)***
+***RFC 191 Weaving Hook Enhancements***
 
 Addresses various enhancements to the Weaving Hook Service
 specification.
 
-***RFC 190 Declarative Service Enhancements (Not Active)***
+***RFC 190 Declarative Service Enhancements***
 
 Declarative Services provide functionality to implement Dependency
 Injection programming in OSGi based applications. This RFC proposes
@@ -338,7 +338,7 @@ property handling through annotation interfaces, new features introduced
 in Configuration Admin 1.4 and 1.5, service scopes, and defines an
 extender namespace.
 
-***RFC 189 HTTP Service Updates (Not Active)***
+***RFC 189 HTTP Service Updates***
 
 The current Http Service specification is based on Servlet API 2.1. As
 such it misses newer functionality such as Servlet Filters or event
@@ -347,7 +347,7 @@ whiteboard pattern approach. This RFC lists requirement to create a new
 Http Whiteboard Service
 specification.
 
-***RFC 188 Native Namespace (Not Active)***
+***RFC 188 Native Namespace***
 
 The generic capabilities and requirements model in OSGi provides a
 common way to express most dependencies specified by the OSGi Core
@@ -361,7 +361,7 @@ namespace is for native code as defined by the Bundle-NativeCode header.
 This RFC provides a new standard namespace for defining bundle native
 code dependencies
 
-***RFC 187 Complex Repository Requirements (Not Active)***
+***RFC 187 Complex Repository Requirements***
 
 The generic capabilities and requirements model in OSGi provides a
 powerful constraints-based resource selection model, however the API for
@@ -371,13 +371,13 @@ provide a technical design for the relevant requirements as stated in
 RFP 148. This RFC focuses on generic Requirements in the context of the
 Repository Service API
 
-***RFC 185 Data Transfer Objects (Not Active)***
+***RFC 185 Data Transfer Objects***
 
 Define a set of data-only objects to represent runtime objects. The
 types will have limited behavior to support easy serialization and use
 by management agents to communicate with external systems
 
-***RFC 183 Cluster Information (Not Active)***
+***RFC 183 Cluster Information***
 
 The Computing Cloud often provides a highly dynamic environment where
 the load of a system might change, the topology of the cloud nodes might
@@ -389,12 +389,12 @@ observed characteristics, topology or requirements. An OSGi cloud can
 also be repurposed which can save network bandwidth as VM images only
 need to be sent to cloud nodes once.
 
-***RFC 182 REST Interface (Not Active)***
+***RFC 182 REST Interface***
 
 This RFC describes a REST interface for managing OSGi framework
 instances, e.g., in cloud computing setups
 
-***RFC 180 Portable Java Contracts (Not Active)***
+***RFC 180 Portable Java Contracts***
 
 One of the promises of OSGi is the ability of a bundle to know that the
 runtime provides the capabilities it needs. At one level this is based
